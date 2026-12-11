@@ -8,7 +8,7 @@ HERE="$(cd "$(dirname "$0")" && pwd)"
 ROOT="$(cd "$HERE/.." && pwd)"
 ALLOW_NO_CLIENT=0; [ "${1:-}" = "--allow-no-client" ] && ALLOW_NO_CLIENT=1
 OUT="${TUXSYNC_DEB_OUT:-$ROOT/dist}"
-MAINTAINER="${TUXSYNC_MAINTAINER:-Shawn M. Clarady <noreply@localhost>}"
+MAINTAINER="${TUXSYNC_MAINTAINER:-Shawn M. Clarady <sclarady010@gmail.com>}"
 
 command -v dpkg-deb >/dev/null || { echo "dpkg-deb not found (sudo apt install dpkg-dev)"; exit 1; }
 VERSION="$(sed -n 's/^__version__ = "\(.*\)"$/\1/p' "$ROOT/cleardrive/__init__.py")"
