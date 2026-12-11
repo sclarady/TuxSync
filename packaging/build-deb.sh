@@ -48,7 +48,7 @@ printf '#!/usr/bin/python3\nimport sys\nfrom cleardrive.cli import main\nsys.exi
 chmod 755 "$PKG/usr/bin/tuxsync"
 ln -s tuxsync "$PKG/usr/bin/cleardrive"
 
-for n in 48 64 128 256; do
+for n in 16 22 24 32 48 64 128 256 512; do
   install -D -m 644 "$HERE/icons/${n}x${n}/tuxsync.png" "$PKG/usr/share/icons/hicolor/${n}x${n}/apps/tuxsync.png"
 done
 install -m 644 "$HERE/tuxsync.desktop" "$PKG/usr/share/applications/tuxsync.desktop"
@@ -97,8 +97,7 @@ Section: net
 Priority: optional
 Installed-Size: $SIZE
 Depends: python3 (>= 3.10), python3-googleapi, python3-google-auth-oauthlib
-Recommends: python3-watchdog, libxcb-cursor0
-Suggests: python3-pyside6.qtwidgets
+Recommends: python3-pyside6.qtwidgets, python3-watchdog, libxcb-cursor0
 Description: Google Drive sync client for Linux
  TuxSync keeps a folder on your computer in step with your Google Drive:
  two-way sync, a download-only mirror, or one-way backup. Deletions go to the

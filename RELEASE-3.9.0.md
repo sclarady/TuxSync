@@ -13,3 +13,7 @@
 
 ## Tests
 About module, guide PDF (searchable text, metadata, bookmarks, no empty pages), `about`/`guide` commands, the real About card and button (offscreen), and the `.deb` contents and desktop action.
+
+## Packaging fixes (rebuild of 3.9.0)
+* The Qt GUI library `python3-pyside6.qtwidgets` is now **Recommended** instead of only Suggested, so apt installs it where the distribution has it. On releases without it (such as Linux Mint 22 / Ubuntu 24.04), the pip step in the checklist is still needed.
+* Menu icons added at 16, 22, 24, 32 and 512 px, alongside 48 to 256 px.

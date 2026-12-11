@@ -74,7 +74,7 @@ class LauncherFile(unittest.TestCase):
             from PIL import Image
         except ImportError:
             self.skipTest("Pillow not installed")
-        for n in (48, 64, 128, 256):
+        for n in (16, 22, 24, 32, 48, 64, 128, 256, 512):
             with Image.open(ROOT / "packaging" / "icons" / f"{n}x{n}" / "tuxsync.png") as im:
                 self.assertEqual(im.size, (n, n))
 
@@ -106,6 +106,8 @@ class DebPackage(unittest.TestCase):
         for dep in ("python3 (>= 3.10)", "python3-googleapi", "python3-google-auth-oauthlib"):
             self.assertIn(dep, depends)
         self.assertNotIn("pyside6", depends.lower())                          # GUI is only recommended
+        recommends = [l for l in info.splitlines() if l.startswith("Recommends:")][0]
+        self.assertIn("python3-pyside6.qtwidgets", recommends)               # apt installs it where available
 
     def test_expected_files_and_modes(self):
         x = Path(self.extract)
@@ -113,7 +115,8 @@ class DebPackage(unittest.TestCase):
                     "usr/lib/python3/dist-packages/cleardrive/autostart.py", "usr/lib/python3/dist-packages/cleardrive/tuxsync.png",
                     "usr/lib/python3/dist-packages/cleardrive/tray-idle-dark-22.png",
                     "usr/share/applications/tuxsync.desktop", "usr/lib/systemd/user/tuxsync.service",
-                    "usr/share/icons/hicolor/256x256/apps/tuxsync.png", "usr/share/doc/tuxsync/copyright",
+                    "usr/share/icons/hicolor/256x256/apps/tuxsync.png", "usr/share/icons/hicolor/16x16/apps/tuxsync.png",
+                    "usr/share/icons/hicolor/512x512/apps/tuxsync.png", "usr/share/doc/tuxsync/copyright",
                     "usr/share/doc/tuxsync/changelog.Debian.gz"):
             self.assertTrue((x / rel).exists(), rel)
         self.assertTrue((x / "usr/bin/cleardrive").is_symlink())
