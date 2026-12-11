@@ -1,0 +1,13 @@
+[Unit]
+Description=ClearDrive background sync
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=%h/.local/share/cleardrive/venv/bin/cleardrive daemon
+Restart=on-failure
+RestartSec=30
+RestartPreventExitStatus=78
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,5 @@
+# TuxSync 3.3.0 preview
+Sign-in: users now click "Sign in with Google" (first-run welcome window, or the tray's "Sign in with Google again"). The app bundles its own OAuth client (cleardrive/client_secret.json, supplied by the developer at build time), so no Google Cloud setup is needed by users. `tuxsync setup --client-secret FILE` still overrides the bundled client.
+Expired or revoked sign-in no longer kills the tray's sync thread: the tray shows a notice, and syncing resumes after signing in again. The headless daemon exits with status 78 and the systemd unit has RestartPreventExitStatus=78, so a signed-out service no longer restarts every 30 s. Auth failures are a dedicated SignInRequired exception instead of a string match.
+If inotify watches run out, file watching falls back to periodic scans instead of crashing. systemd unit now has Wants=network-online.target. Tray window title shows the real version.
+Tests: 46 pass (4 new sign-in tests). Welcome window smoke-tested offscreen with a fake sign-in; the real Google sign-in, the KDE tray and everything else in 3.2.1's "not live-tested" list are still untested live.
