@@ -14,7 +14,7 @@ This is a ground-up rewrite of ClearDrive 2.x. **Live testing against real Googl
 ## Installing
 **As a package (recommended on Debian, Ubuntu, Kubuntu, Mint, KDE neon).** The `.deb` uses your distribution's Python libraries (no pip, no virtual environment) and adds TuxSync to the application menu with its icon:
 ```bash
-sudo apt install ./tuxsync_3.9.0_all.deb        # apt installs the dependencies (and python3-watchdog and libxcb-cursor0, which Qt needs)
+sudo apt install ./tuxsync_3.9.1_all.deb        # apt installs the dependencies (and python3-watchdog and libxcb-cursor0, which Qt needs)
 pip install --user --break-system-packages PySide6-Essentials   # the window; Ubuntu and Mint have no apt package for it (Debian 13+: sudo apt install python3-pyside6.qtwidgets)
 tuxsync tray                                    # or open TuxSync from the application menu
 ```

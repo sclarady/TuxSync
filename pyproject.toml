@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cleardrive"
-version = "3.9.0"
+version = "3.9.1"
 description = "Google Drive sync client for Linux (two-way sync, backup, or download mirror)"
 requires-python = ">=3.10"
 dependencies = [
