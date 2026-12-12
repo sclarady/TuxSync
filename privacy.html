@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TuxSync privacy policy</title>
+<link rel="canonical" href="https://tuxsync.com/privacy.html">
+<meta name="description" content="How TuxSync handles your Google data: it stays on your computer.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Before publishing, fill in the highlighted items: the support email address and the download link. -->
+<header class="site"><div class="wrap">
+<a class="brand" href="index.html">TuxSync</a>
+<nav><a href="index.html#features">Features</a><a href="index.html#signin">Sign-in</a><a href="privacy.html">Privacy</a><a href="TuxSync-User-Guide.pdf">User guide</a></nav>
+</div></header>
+
+<main class="wrap">
+<h1>TuxSync privacy policy</h1>
+<p class="lead">Last updated: December 11, 2026</p>
+
+<div class="note"><strong>In short.</strong> TuxSync runs on your computer. The developer operates no server, receives none of your data, and cannot read your files. TuxSync talks only to Google, to sync the Google Drive you choose.</div>
+
+<p>"TuxSync" is a desktop app for Linux, developed by Shawn M. Clarady ("the developer", "I"), that keeps a folder on your computer in step with your Google Drive. This policy explains what Google data TuxSync accesses, how it uses it, where it is kept, and how you can remove it.</p>
+
+<h2>1. What TuxSync accesses</h2>
+<p>When you sign in with Google and approve access, TuxSync can use the Google Drive permission <code>https://www.googleapis.com/auth/drive</code>. Through it, the app on your computer accesses:</p>
+<ul>
+<li><strong>Your account name and email address</strong>, to show which account is signed in and to notice when a folder was synced with a different account.</li>
+<li><strong>Information about your files and folders</strong>: names, identifiers, locations, types, sizes, checksums, modification times and whether an item is in the trash.</li>
+<li><strong>The contents of your files</strong>, to download them to your computer and to upload changes or backups you choose.</li>
+<li><strong>The list of changes</strong> in your Drive, to find what is new since the last check.</li>
+</ul>
+<p>TuxSync does not access your Gmail, Calendar, Photos or any other Google service. It does not change who a file is shared with.</p>
+
+<h2>2. How the data is used</h2>
+<p>Only to provide the features you see in the app: downloading your Drive to your chosen folder, uploading local changes (in two-way and backup modes), backing up folders you add, moving files to the trash when you delete them, and showing sync status. TuxSync does not use your data for advertising, profiling, analytics, or training any model.</p>
+
+<h2>3. Where the data is kept</h2>
+<p>All of it stays on your computer. There is no TuxSync server.</p>
+<table>
+<tr><th>What</th><th>Where on your computer</th></tr>
+<tr><td>Your synced files</td><td>The folder you chose, by default <code>~/Google Drive</code></td></tr>
+<tr><td>Sign-in token</td><td><code>~/.config/cleardrive/token.json</code>, readable only by your user</td></tr>
+<tr><td>Settings</td><td><code>~/.config/cleardrive/config.json</code></td></tr>
+<tr><td>Sync history (file names, identifiers, checksums)</td><td><code>~/.local/state/cleardrive/</code></td></tr>
+<tr><td>Log file (may include file names)</td><td><code>~/.local/state/cleardrive/cleardrive.log</code></td></tr>
+<tr><td>Recovery folder for items deleted on Drive</td><td><code>~/.local/share/cleardrive/trash/</code></td></tr>
+</table>
+
+<h2>4. Sharing and transfers</h2>
+<p>TuxSync sends data only between your computer and Google, over encrypted connections. It does not send your data, file names, or any usage information to the developer or to any other third party. It does not sell data, and no person, including the developer, can read your files through TuxSync.</p>
+
+<h2>5. Google API Services User Data Policy</h2>
+<p>TuxSync's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>6. How long it is kept, and how to remove it</h2>
+<p>Data stays on your computer until you remove it. You can:</p>
+<ul>
+<li><strong>Sign out</strong> in the app, or run <code>tuxsync signout --revoke</code>. This deletes the sign-in token from your computer and revokes TuxSync's access at Google. Your files are not touched.</li>
+<li><strong>Revoke access from Google</strong> in your Google Account, under the apps and services that have access to your account.</li>
+<li><strong>Forget the sync history</strong> with <code>tuxsync reset --yes</code>.</li>
+<li><strong>Delete everything TuxSync stored</strong> by removing the folders listed in section 3, after uninstalling the app. Your files in Google Drive are not deleted by TuxSync uninstalling.</li>
+</ul>
+
+<h2>7. Security</h2>
+<p>The sign-in token is saved in a file that only your user account can read. Downloads are checked against Google's checksum before they replace anything. Deletions go to Google Drive's trash or a local recovery folder, never a permanent delete, and large batches wait for your approval. If you suspect your token has leaked, revoke access as described above.</p>
+
+<h2>8. This website</h2>
+<p>This website is a set of static pages. It sets no cookies and uses no analytics or advertising. The company that hosts it, GitHub (through GitHub Pages), may keep ordinary server logs such as IP addresses.</p>
+
+<h2>9. Children</h2>
+<p>TuxSync is not directed at children under 13, and the developer does not knowingly collect information from them. The developer collects no information from anyone.</p>
+
+<h2>10. Changes to this policy</h2>
+<p>If TuxSync's handling of data changes, this page will be updated before the change is released, and the date above will change.</p>
+
+<h2>11. Contact</h2>
+<p>Questions or requests: <a href="mailto:[SUPPORT-EMAIL]"><span class="todo">[SUPPORT-EMAIL]</span></a>.</p>
+</main>
+<footer><div class="wrap">
+<p>TuxSync is developed by Shawn M. Clarady. Copyright &copy; 2026 Shawn M. Clarady. Licence: the <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU General Public License, version 3</a>.</p>
+<p>TuxSync is an independent project. It is not affiliated with, endorsed by or sponsored by Google. Google Drive is a trademark of Google LLC.</p>
+<p><a href="privacy.html">Privacy policy</a> &middot; <a href="mailto:[SUPPORT-EMAIL]"><span class="todo">[SUPPORT-EMAIL]</span></a></p>
+</div></footer>
+</body>
+</html>
