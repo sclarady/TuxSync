@@ -17,9 +17,9 @@
 
 <main class="wrap">
 <h1>TuxSync privacy policy</h1>
-<p class="lead">Last updated: December 11, 2026</p>
+<p class="lead">Last updated: December 14, 2026</p>
 
-<div class="note"><strong>In short.</strong> TuxSync runs on your computer. The developer operates no server, receives none of your data, and cannot read your files. TuxSync talks only to Google, to sync the Google Drive you choose.</div>
+<div class="note"><strong>In short.</strong> TuxSync runs on your computer. The developer operates no server, receives none of your data, and cannot read your files. TuxSync talks to Google, to sync the Google Drive you choose, and to this website, only to check for a new version.</div>
 
 <p>"TuxSync" is a desktop app for Linux, developed by Shawn M. Clarady ("the developer", "I"), that keeps a folder on your computer in step with your Google Drive. This policy explains what Google data TuxSync accesses, how it uses it, where it is kept, and how you can remove it.</p>
 
@@ -50,6 +50,10 @@
 
 <h2>4. Sharing and transfers</h2>
 <p>TuxSync sends data only between your computer and Google, over encrypted connections. It does not send your data, file names, or any usage information to the developer or to any other third party. It does not sell data, and no person, including the developer, can read your files through TuxSync.</p>
+
+<h3>Checking for updates</h3>
+<p>Once a day, TuxSync downloads a small public file from this website, <code>https://tuxsync.com/latest.json</code>, which holds the newest version number. The request contains nothing about you, your account or your files: no identifier, no file names, no usage data. Like any web request, it reveals your computer's IP address and the TuxSync version to the website's host (see section 8). You can turn this off in the TuxSync window, under <strong>Startup and appearance</strong>, with <strong>Tell me when a new version of TuxSync is available</strong>.</p>
+<p>Installing TuxSync also adds its update source, <code>https://tuxsync.com/apt</code>, to your system. When your system checks for updates, it downloads TuxSync's package list from there in the same way, which also reveals your IP address to the host. You can switch the source off in your system's software settings; it stays off when TuxSync is updated. Uninstalling TuxSync removes the source.</p>
 
 <h2>5. Google API Services User Data Policy</h2>
 <p>TuxSync's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
