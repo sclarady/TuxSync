@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-tuxsync-link">
+    <comment>Google Drive link</comment>
+    <sub-class-of type="application/json"/>
+    <icon name="tuxsync"/>
+    <glob pattern="*.gdoc"/>
+    <glob pattern="*.gsheet"/>
+    <glob pattern="*.gslides"/>
+    <glob pattern="*.gdraw"/>
+    <glob pattern="*.gform"/>
+    <glob pattern="*.gsite"/>
+    <glob pattern="*.gmap"/>
+    <glob pattern="*.gjam"/>
+    <glob pattern="*.gscript"/>
+    <glob pattern="*.glink"/>
+  </mime-type>
+</mime-info>

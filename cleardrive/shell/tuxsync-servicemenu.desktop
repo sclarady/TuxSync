@@ -1,0 +1,22 @@
+[Desktop Entry]
+Type=Service
+X-KDE-ServiceTypes=KonqPopupMenu/Plugin
+MimeType=all/allfiles;inode/directory;
+Actions=tuxsyncOpen;tuxsyncCopy;tuxsyncSync;
+X-KDE-Submenu=TuxSync
+Icon=tuxsync
+
+[Desktop Action tuxsyncOpen]
+Name=Open in Google Drive
+Icon=internet-web-browser
+Exec=@TUXSYNC@ open --notify %U
+
+[Desktop Action tuxsyncCopy]
+Name=Copy Google Drive link
+Icon=edit-copy
+Exec=@TUXSYNC@ link --copy --notify %U
+
+[Desktop Action tuxsyncSync]
+Name=Sync now
+Icon=view-refresh
+Exec=@TUXSYNC@ control sync

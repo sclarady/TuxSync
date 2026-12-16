@@ -1,0 +1,8 @@
+dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+# The Google client is added only when building a release package
+cleardrive/client_secret.json
+# Never commit the private signing key
+*PRIVATE*.asc

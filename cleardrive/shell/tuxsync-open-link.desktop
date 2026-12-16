@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Open Google Drive link
+Comment=Open a Google Docs, Sheets or Slides link file in your web browser
+Exec=@TUXSYNC@ open --notify %U
+Icon=tuxsync
+Terminal=false
+NoDisplay=true
+MimeType=application/x-tuxsync-link;
+Categories=Network;

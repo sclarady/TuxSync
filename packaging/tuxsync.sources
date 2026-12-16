@@ -1,0 +1,8 @@
+# TuxSync updates, signed by the TuxSync developer. Installed with the tuxsync package.
+# To stop receiving TuxSync updates, switch this source off in your system's software settings.
+Types: deb
+URIs: https://tuxsync.com/apt
+Suites: stable
+Components: main
+Architectures: all
+Signed-By: /usr/share/keyrings/tuxsync-archive-keyring.gpg
