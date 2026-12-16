@@ -1,0 +1,61 @@
+....CONFLICT c.txt: local version kept as c (conflicted copy 2026-12-05 070501).txt
+.download-new failed for big.bin: network down
+....Change token expired; doing a full re-scan of Drive
+Change token expired; doing a full re-scan of Drive
+.HOLD: 4 deletions planned (limit 1). Nothing deleted.
+PENDING DELETE: trash-remote D/a.txt
+PENDING DELETE: trash-local E/b.txt
+PENDING DELETE: trash-local-dir E
+PENDING DELETE: trash-remote-dir D
+..........HOLD: 40 deletions planned (limit 5). Nothing deleted.
+PENDING DELETE: trash-remote f0.txt
+PENDING DELETE: trash-remote f1.txt
+PENDING DELETE: trash-remote f10.txt
+PENDING DELETE: trash-remote f11.txt
+PENDING DELETE: trash-remote f12.txt
+PENDING DELETE: trash-remote f13.txt
+PENDING DELETE: trash-remote f14.txt
+PENDING DELETE: trash-remote f15.txt
+PENDING DELETE: trash-remote f16.txt
+PENDING DELETE: trash-remote f17.txt
+PENDING DELETE: trash-remote f18.txt
+PENDING DELETE: trash-remote f19.txt
+PENDING DELETE: trash-remote f2.txt
+PENDING DELETE: trash-remote f20.txt
+PENDING DELETE: trash-remote f21.txt
+PENDING DELETE: trash-remote f22.txt
+PENDING DELETE: trash-remote f23.txt
+PENDING DELETE: trash-remote f24.txt
+PENDING DELETE: trash-remote f25.txt
+PENDING DELETE: trash-remote f26.txt
+PENDING DELETE: trash-remote f27.txt
+PENDING DELETE: trash-remote f28.txt
+PENDING DELETE: trash-remote f29.txt
+PENDING DELETE: trash-remote f3.txt
+PENDING DELETE: trash-remote f30.txt
+PENDING DELETE: trash-remote f31.txt
+PENDING DELETE: trash-remote f32.txt
+PENDING DELETE: trash-remote f33.txt
+PENDING DELETE: trash-remote f34.txt
+PENDING DELETE: trash-remote f35.txt
+PENDING DELETE: trash-remote f36.txt
+PENDING DELETE: trash-remote f37.txt
+PENDING DELETE: trash-remote f38.txt
+PENDING DELETE: trash-remote f39.txt
+PENDING DELETE: trash-remote f4.txt
+PENDING DELETE: trash-remote f5.txt
+PENDING DELETE: trash-remote f6.txt
+PENDING DELETE: trash-remote f7.txt
+PENDING DELETE: trash-remote f8.txt
+PENDING DELETE: trash-remote f9.txt
+......HOLD: 2 deletions planned (limit 1). Nothing deleted.
+PENDING DELETE: trash-local D/a.txt
+PENDING DELETE: trash-local-dir D
+......HOLD: 1 deletions planned (limit 1). Nothing deleted.
+PENDING DELETE: trash-remote a
+....download-new failed for flaky.txt: offline
+.
+----------------------------------------------------------------------
+Ran 37 tests in 7.690s
+
+OK

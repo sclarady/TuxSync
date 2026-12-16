@@ -1,0 +1,13 @@
+[Unit]
+Description=TuxSync background sync
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=/usr/bin/tuxsync daemon
+Restart=on-failure
+RestartSec=30
+RestartPreventExitStatus=78
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=TuxSync
+GenericName=Google Drive sync
+Comment=Keep a folder on this computer in sync with Google Drive
+Exec=tuxsync tray
+Icon=tuxsync
+Terminal=false
+Categories=Network;FileTransfer;
+Keywords=Google;Drive;sync;backup;cloud;
+Actions=Guide;
+
+[Desktop Action Guide]
+Name=User guide
+Exec=tuxsync guide
+Icon=tuxsync

@@ -1,0 +1,7 @@
+[Nemo Action]
+Name=Open in Google Drive
+Comment=Open this item on drive.google.com
+Exec=@TUXSYNC@ open --notify %U
+Icon-Name=tuxsync
+Selection=notnone
+Extensions=any;

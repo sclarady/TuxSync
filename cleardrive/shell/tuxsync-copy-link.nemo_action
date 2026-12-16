@@ -1,0 +1,7 @@
+[Nemo Action]
+Name=Copy Google Drive link
+Comment=Copy the drive.google.com link of this item
+Exec=@TUXSYNC@ link --copy --notify %U
+Icon-Name=tuxsync
+Selection=notnone
+Extensions=any;

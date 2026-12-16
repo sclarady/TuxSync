@@ -1,0 +1,7 @@
+[Nemo Action]
+Name=TuxSync: Sync now
+Comment=Check Google Drive for changes right away
+Exec=@TUXSYNC@ control sync
+Icon-Name=tuxsync
+Selection=any
+Extensions=any;
