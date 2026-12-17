@@ -74,6 +74,20 @@ class Website(unittest.TestCase):
             self.assertIn('<a href="terms.html">Terms of service</a>', page, f)
             self.assertIn(f'<!--email_off--><a href="mailto:{about.CONTACT_EMAIL}">', page, f)
 
+    def test_sitemap_lists_each_page_by_its_canonical_address(self):
+        import re, xml.etree.ElementTree as ET
+        ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+        locs = [e.text for e in ET.parse(SITE / "sitemap.xml").getroot().findall("s:url/s:loc", ns)]
+        for f in ("index.html", "privacy.html", "terms.html"):
+            canonical = re.search(r'rel="canonical" href="([^"]+)"', (SITE / f).read_text()).group(1)
+            self.assertIn(canonical, locs, f)
+        for loc in locs:
+            name = loc.replace("https://tuxsync.com/", "") or "index.html"
+            self.assertTrue((SITE / name).exists(), loc)
+        robots = (SITE / "robots.txt").read_text()
+        self.assertIn("Sitemap: https://tuxsync.com/sitemap.xml", robots)
+        self.assertNotIn("Disallow: /\n", robots)
+
 
 if __name__ == "__main__":
     unittest.main()

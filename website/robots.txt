@@ -1,0 +1,5 @@
+# tuxsync.com: every page may be crawled. The update source is for apt, not for search results.
+User-agent: *
+Disallow: /apt/
+
+Sitemap: https://tuxsync.com/sitemap.xml
