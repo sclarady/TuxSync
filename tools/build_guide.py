@@ -571,10 +571,12 @@ H2("Where deleted files go", "recovery")
 table([
     ["If you…", "TuxSync…", "How to get it back"],
     ["Delete a file on this computer (two-way mode)", "Moves it to <b>Google Drive's trash</b>, after the checks below.", "Open Drive in your browser, choose Trash, and restore the file. Google keeps trashed files for 30 days."],
-    ["Delete a file on Drive", "Moves your local copy to the <b>recovery folder</b>, after the checks below, "
+    ["Delete a file or folder on Drive", "Moves your local copy to the <b>recovery folder</b>, after the checks below, "
                                f"<font face='Mono' size='8.6'>~/.local/share/cleardrive/trash/</font>.",
      f"Click <b>Recovery folder</b> in the window (or <b>Open recovery trash</b> in the tray menu) and copy the file back. It stays there until you delete it."],
 ], [0.25, 0.37, 0.38])
+P("A folder deleted on Drive goes to the recovery folder once it is empty here. If it still holds a file that never reached Drive, "
+  "TuxSync keeps the folder and puts it back on Drive with that file, so nothing unsynced is lost.")
 callout("note", f"Recovery files are kept until you remove them. If you want TuxSync to clear old ones automatically, set {c('trash_days')} in the settings file (section 18).")
 H2("The safety checks", "guard")
 P("In <b>two-way</b> mode TuxSync only passes on a deletion after two checks:")

@@ -1,5 +1,5 @@
 Package: tuxsync
-Version: 3.10.10
+Version: 3.10.11
 Architecture: all
 Maintainer: Shawn M. Clarady <tuxsync@outlook.com>
 Section: net
@@ -15,8 +15,8 @@ Description: Sync client for Google Drive on Linux
  .
  You sign in with your own Google account in your web browser; TuxSync never
  sees your password.
-Filename: pool/main/t/tuxsync/tuxsync_3.10.10_all.deb
-Size: 1290700
-MD5sum: fe629b7f1cd6463c97a715c02cf43bcf
-SHA1: 2db3092d44e369b2bc581c77fb2527b8a39b9acf
-SHA256: 3ac2b755f3e9ee31adf8e446f6bd4f5b68251ba2fd76d718b3c29ab7427602e4
+Filename: pool/main/t/tuxsync/tuxsync_3.10.11_all.deb
+Size: 1290814
+MD5sum: 837ac9d23124bae1f793ec5aa0850992
+SHA1: 6d42671e5e0f0beb5d8e9c79e46a5ecdcb954ebe
+SHA256: c3836ec356db2c9721701179139023ebeae7c8673d67adf6cac446870d8df21a

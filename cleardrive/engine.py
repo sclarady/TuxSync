@@ -293,6 +293,7 @@ class Engine:
             return "dry-run"
         parent = self._remote_dir_id(parent_of(path))
         item = self.drive.create_folder(parent, name_of(path))
+        log.info("MKDIR-REMOTE: %s (folder needed for a file going to Drive)", path)
         self._mirror_put(item)
         self._dir_ids[path] = item.id
         try:
@@ -723,11 +724,15 @@ class Engine:
             self._del_base(ident=r.id, path=p)
             self.stats["deleted"] += 1
         elif action == "trash-local-dir":
+            d = self._safe(p)
             try:
-                os.rmdir(self._safe(p))
+                empty = not any(os.scandir(d))
             except OSError:
+                empty = False
+            if not empty:
                 log.info("Keeping local folder %s (it still has contents)", p)
                 return
+            self._to_local_trash(p)                  # like files: recoverable from the recovery folder
             self._del_base(path=p)
             self.stats["deleted"] += 1
 

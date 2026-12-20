@@ -5,30 +5,30 @@ Origin: TuxSync
 Label: TuxSync
 Suite: stable
 Codename: stable
-Date: Mon, 14 Dec 2026 06:20:59 GMT
+Date: Sun, 20 Dec 2026 04:24:20 GMT
 Architectures: all
 Components: main
 Acquire-By-Hash: no
 Description: TuxSync updates (https://tuxsync.com)
 MD5Sum:
- f487f7da36fdc348f8731b26359000d6        992 main/binary-all/Packages
- ff811ef06ed54b3d14c65ce911ed5a1f        646 main/binary-all/Packages.gz
+ 69b380ee1e3b76fd9db82b0d8a3efdfe        992 main/binary-all/Packages
+ f021ef80c474fcdbf44798343fc51042        648 main/binary-all/Packages.gz
 SHA256:
- 0d5f86999edd6ecb088d5c1c50f1fdcaf2f748f63a5d8670898dd98198d7bdce        992 main/binary-all/Packages
- ff5e5425f3b0d87cb9ce3fb912feadfa955362c147c9cdf4a2908f20fe256ba0        646 main/binary-all/Packages.gz
+ 4cbb31f10201884d6b506ec67949f6d96d5abcc29b3078f9abfd12984cafd72f        992 main/binary-all/Packages
+ 8bbb5c2ea6c674a2664fcb71997ac4a924a3379f2b6b8337277acd48b0210630        648 main/binary-all/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE258CIiQULLQ35ANupN7emkE1CwYFAmsfissACgkQpN7emkE1
-Cwaw2hAAp18acKQi/ePC54uraGUdLaagt6k9Md8xHSsvp9ebAlYEJz6kBgPdc5gQ
-FcMk5ZrWai7WdXh+NAv88qfV7qRN6KgYzWswgCoyIa5PENmuNMZ4OzslopOSGHrZ
-XGG+vsdf+5yFT/svk/JfPaKmS3muyE65rlqX/gt6+J3Do64F/wsO53raPKPpooMe
-L5mDIrb4ZBMh7VcNFWPVE1f57A4S1JHezqjEm+vIlcPRxiPqEOhEE9CDmf9ogbCr
-+4PMejBAEWgy5sq132ikWOEkrnUMVmxhRj7DV2zJQ4/nHGwT9vWXYx82GJgOoIkT
-LBOkKCydF5/o8fJbzRbxu2vZlALfLZ7//LlXOED6pp6rC+3zYZmlgy/YTznBkRQT
-QuPWvA4YXyrbWOios0uCAuyQrBCtqrMmozUsfgzqV7/tjfcg8XFmwlXTX3o3dwxt
-y2A6qw9S5T/tmYF+Omht4Z96g8Fa0i9CNWt1UikIStWXs4icUXFrHq5oCPQj7GhA
-mUk8G9KYRVSZawgTHiBSJGkljQNSXX/YWs1mAmYSdx3+/uV7I5cWpY/JVGkmlmO0
-DH1jgPpmTe3Bn1dypPOFi2R3KgstEB7njUaeRk7tahS7D3+idpVd9dQPB2vw+W8W
-4nA/zFXA77OR2kHzo/5H1zVW0o+HeUzJW+GQPd+eVRr8v4+/CHk=
-=3Tx1
+iQIzBAEBCgAdFiEE258CIiQULLQ35ANupN7emkE1CwYFAmsnWHQACgkQpN7emkE1
+CwYoIA/+Lx01B+pLvcNNSPTW+z1+qz7Qv1Q9gBs5IyV+KYwyVyc9swQ0dCSbiWMv
+KfdY+YlYsTebDGHzlHsf7aVFaaSAgQ6moVyNrd6/5oqLRGM4Nz7MuONvyA3LERff
+3oQYILdqnNSa8qtzTI4hHRGfdzMe4LO5SE9ITJYD/9XbFNmffqjUwszUlhN3mfEL
+Y24TvH2uWJNyXEttpFzDMtL6lOZhkj/EdNjHexDtX7PHSi0YlpVJLHMyqsq4i4k1
+r6RqKhftUlWGeiQmhB3uty9of7gTnzHI7wKgYIoMVfVx7sx2ZJdXIr7CcLomh/fV
+A5hqZ3qIXi2IrFgXqxIH4ZvFQqvISYw0+/Gp1locSXJl7jHnJqPL7zxdedTvzs5e
+zysJ2b4lGmi3sLbK6V/LXlfc6zOg+gtoLrBRJB94AHjrVsezl2th+QEvMewdESZW
+MdYdoDUKTEzQholX7oSf5EgTdI2urTRcHtkDZnuhVmBqA8t6kNQkjLcnRXWFdNgP
+QZD0A9R1iEXd3MFaAAWPaW751e9/UUIcQJpvMYPuL1GuM28JL1ADw7pdzMf2yenL
+fErDjcAabu/bLro16/c1bGvtW+xgcHf5y8x1HNy4RCuFhXT8MmS7Nmzds7Uv5XDb
+o7SCC5DEQKhPGAyuGQf2x2yrajUi23PyGWhG/YrdVdNrHCNa35M=
+=iJ1F
 -----END PGP SIGNATURE-----
