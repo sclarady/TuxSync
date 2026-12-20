@@ -14,7 +14,7 @@ This is a ground-up rewrite of ClearDrive 2.x. **Live testing against real Googl
 ## Installing
 **As a package (recommended on Debian, Ubuntu, Kubuntu, Mint, KDE neon).** The `.deb` uses your distribution's Python libraries (no pip, no virtual environment) and adds TuxSync to the application menu with its icon:
 ```bash
-sudo apt install ./tuxsync_3.10.10_all.deb        # apt installs everything, including python3-pyqt6 (the window's Qt library)
+sudo apt install ./tuxsync_3.10.11_all.deb        # apt installs everything, including python3-pyqt6 (the window's Qt library)
 tuxsync tray                                    # or open TuxSync from the application menu
 ```
 The welcome window offers **Start TuxSync when I log in** (on by default). It can be changed later in the control window or with `tuxsync autostart on|off|status`. At login TuxSync starts minimized in the tray. A systemd user unit (`tuxsync.service`) is also installed but not enabled; you only need it for headless use. Remove with `sudo apt remove tuxsync`; your settings, sign-in and recovery folder are kept.
