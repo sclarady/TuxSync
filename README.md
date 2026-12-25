@@ -82,6 +82,10 @@ Right-click a file or folder in your TuxSync folder to **Open in Google Drive** 
 `setup` (folder, mode, `--interval-minutes`, optional own OAuth client) · `auth` (headless sign-in) · `account` · `signout` · `switch-account` · `pending` · `approve PATH…|--all` · `keep PATH…|--all` · `sync [--dry-run] [--approve-deletes]` · `daemon` · `tray` · `status` · `open` · `link` · `filemanager` · `guide` · `about` · `reset --yes` (forget history, touches no files).
 Config: `~/.config/cleardrive/config.json` (`ignore` = extra filename globs, `interval` seconds, `backup_interval` seconds between runs of additional backup locations (default 900), `remote_root` = Drive folder ID to sync only one folder). Log: `~/.local/state/cleardrive/cleardrive.log`.
 
+## Support
+
+If this app helped you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/sclarady).
+
 ## Licence
 
 TuxSync is free software, released under the GNU General Public License, version 3 (see `LICENSE`). Copyright (C) 2026 Shawn M. Clarady. Contact: tuxsync@outlook.com.
